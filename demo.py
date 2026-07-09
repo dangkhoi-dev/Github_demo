@@ -1,1 +1,1 @@
-print("Xin Chao The Gioi")
+print("Hello, World!")
